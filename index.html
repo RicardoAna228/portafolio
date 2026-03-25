@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ana Sofía Ricardo | Inicio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <div class="noise"></div>
+  <header class="header">
+    <a href="index.html" class="logo">AR Soft<span class="logo-dot">.</span></a>
+    <nav class="nav">
+      <a href="index.html" class="nav-link active">Inicio</a>
+      <a href="sobre-mi.html" class="nav-link">Sobre mí</a>
+      <a href="habilidades.html" class="nav-link">Habilidades</a>
+      <a href="proyectos.html" class="nav-link">Proyectos</a>
+      <a href="cursos.html" class="nav-link">Cursos</a>
+      <a href="contacto.html" class="nav-link nav-cta">Contacto</a>
+    </nav>
+    <button class="hamburger" onclick="toggleMenu()">&#9776;</button>
+  </header>
+
+  <main class="hero-split">
+    <div class="hero-bg-circle c1"></div>
+    <div class="hero-bg-circle c2"></div>
+    <div class="hero-left">
+      <div class="hero-badge"><span class="badge-dot"></span>Disponible para proyectos</div>
+      <p class="hero-greeting">Hola, soy</p>
+      <h1 class="hero-title">Ana Sofía<br/><span class="gradient-text">Ricardo Aguilar</span></h1>
+      <p class="hero-role">Desarrolladora <span class="role-accent">Web</span></p>
+      <p class="hero-subtitle">Apasionada por crear experiencias digitales limpias, funcionales y con propósito. Estudiante de Ingeniería en IU EAM, Armenia.</p>
+      <div class="hero-actions">
+        <a href="proyectos.html" class="btn-primary">Ver proyectos</a>
+        <a href="contacto.html" class="btn-ghost">Hablemos →</a>
+      </div>
+      <div class="hero-socials">
+        <a href="#" class="social-pill" aria-label="GitHub">GH</a>
+        <a href="#" class="social-pill" aria-label="LinkedIn">LI</a>
+      </div>
+    </div>
+  </main>
+
+  <section class="about-preview">
+    <div class="about-preview-inner">
+      <div class="about-preview-text">
+        <div class="section-tag">// sobre mí</div>
+        <h2 class="section-title-split">Sobre <span class="gradient-text">Mí</span></h2>
+        <p class="about-preview-role">Desarrolladora Web en formación</p>
+        <p style="color:var(--gray);line-height:1.8;margin-bottom:8px;">Soy estudiante de Ingeniería en Desarrollo de Software en la IU EAM. Me apasiona construir interfaces limpias, accesibles y visualmente atractivas. Cada proyecto es una oportunidad de aprender y crecer.</p>
+        <a href="sobre-mi.html" class="btn-ghost" style="margin-top:24px;display:inline-flex;">Leer más →</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="preview-strip">
+    <div class="preview-card" onclick="location.href='habilidades.html'">
+      <h3>Habilidades</h3><p>Mi stack tecnológico y nivel de dominio</p><span class="preview-arrow">→</span>
+    </div>
+    <div class="preview-card" onclick="location.href='proyectos.html'">
+      <h3>Proyectos</h3><p>Trabajos y proyectos desarrollados</p><span class="preview-arrow">→</span>
+    </div>
+    <div class="preview-card" onclick="location.href='cursos.html'">
+      <h3>Cursos</h3><p>Certificaciones y formación continua</p><span class="preview-arrow">→</span>
+    </div>
+    <div class="preview-card" onclick="location.href='contacto.html'">
+      <h3>Contacto</h3><p>¿Hablamos sobre tu proyecto?</p><span class="preview-arrow">→</span>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <p class="footer-copy">© 2025 Ana Sofía Ricardo Aguilar</p>
+      <div class="footer-links">
+        <a href="index.html">Inicio</a><a href="sobre-mi.html">Sobre mí</a><a href="proyectos.html">Proyectos</a><a href="contacto.html">Contacto</a>
+      </div>
+      <div class="footer-socials"><a href="#" aria-label="GitHub">GH</a><a href="#" aria-label="LinkedIn">LI</a></div>
+    </div>
+  </footer>
+  <script src="main.js"></script>
+</body>
+</html>

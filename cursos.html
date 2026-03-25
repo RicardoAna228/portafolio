@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Cursos | Ana Sofía Ricardo</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <div class="noise"></div>
+  <header class="header">
+    <a href="index.html" class="logo">AR Soft<span class="logo-dot">.</span></a>
+    <nav class="nav">
+      <a href="index.html" class="nav-link">Inicio</a>
+      <a href="sobre-mi.html" class="nav-link">Sobre mí</a>
+      <a href="habilidades.html" class="nav-link">Habilidades</a>
+      <a href="proyectos.html" class="nav-link">Proyectos</a>
+      <a href="cursos.html" class="nav-link active">Cursos</a>
+      <a href="contacto.html" class="nav-link nav-cta">Contacto</a>
+    </nav>
+    <button class="hamburger" onclick="toggleMenu()">&#9776;</button>
+  </header>
+
+  <div class="page-hero">
+    <p class="page-tag">// cursos</p>
+    <h1 class="page-title">Mis <span class="gradient-text">Cursos</span></h1>
+    <p class="page-desc">Certificaciones y formación continua en tecnología y desarrollo web.</p>
+  </div>
+
+  <section class="courses-section">
+    <!-- <div class="courses-grid">
+      <div class="course-card">
+        <div class="course-icon">🌐</div>
+        <div class="course-info">
+          <h3>Desarrollo Web Completo</h3>
+          <p class="course-provider">Udemy · 2024</p>
+          <p class="course-desc">HTML, CSS, JavaScript, React y Node.js desde cero hasta nivel intermedio.</p>
+          <span class="course-badge">✓ Completado</span>
+        </div>
+      </div>
+      <div class="course-card">
+        <div class="course-icon">🎨</div>
+        <div class="course-info">
+          <h3>CSS Avanzado y Animaciones</h3>
+          <p class="course-provider">freeCodeCamp · 2024</p>
+          <p class="course-desc">Flexbox, Grid, animaciones CSS, transiciones y diseño responsivo avanzado.</p>
+          <span class="course-badge">✓ Completado</span>
+        </div>
+      </div>
+      <div class="course-card">
+        <div class="course-icon">⚙️</div>
+        <div class="course-info">
+          <h3>JavaScript para Principiantes</h3>
+          <p class="course-provider">Platzi · 2024</p>
+          <p class="course-desc">Variables, funciones, eventos, DOM, fetch y fundamentos de programación.</p>
+          <span class="course-badge">✓ Completado</span>
+        </div>
+      </div>
+      <div class="course-card">
+        <div class="course-icon">🔧</div>
+        <div class="course-info">
+          <h3>Git y GitHub Esenciales</h3>
+          <p class="course-provider">Platzi · 2024</p>
+          <p class="course-desc">Control de versiones, ramas, commits, pull requests y flujo de trabajo colaborativo.</p>
+          <span class="course-badge">✓ Completado</span>
+        </div>
+      </div>
+      <div class="course-card">
+        <div class="course-icon">🖌️</div>
+        <div class="course-info">
+          <h3>Figma para Diseño Web</h3>
+          <p class="course-provider">Coursera · 2025</p>
+          <p class="course-desc">Prototipado, componentes, auto layout y diseño de interfaces en Figma.</p>
+          <span class="course-badge">✓ Completado</span>
+        </div>
+      </div>
+      <div class="course-card">
+        <div class="course-icon">♿</div>
+        <div class="course-info">
+          <h3>Accesibilidad Web (a11y)</h3>
+          <p class="course-provider">Google · 2025</p>
+          <p class="course-desc">Principios WCAG, ARIA, contraste, semántica HTML y pruebas de accesibilidad.</p>
+          <span class="course-badge">✓ Completado</span>
+        </div>
+      </div>
+      <div class="course-card">
+        <div class="course-icon">⚛️</div>
+        <div class="course-info">
+          <h3>Introducción a React</h3>
+          <p class="course-provider">Scrimba · 2025</p>
+          <p class="course-desc">Componentes, props, estado, hooks y fundamentos del ecosistema React.</p>
+          <span class="course-badge" style="background:rgba(155,93,229,0.1);border-color:rgba(155,93,229,0.3);color:var(--v5);">⏳ En progreso</span>
+        </div>
+      </div>
+      <div class="course-card">
+        <div class="course-icon">🗄️</div>
+        <div class="course-info">
+          <h3>SQL y Bases de Datos</h3>
+          <p class="course-provider">Khan Academy · 2025</p>
+          <p class="course-desc">Consultas SQL, modelado de datos, relaciones y gestores de bases de datos.</p>
+          <span class="course-badge" style="background:rgba(155,93,229,0.1);border-color:rgba(155,93,229,0.3);color:var(--v5);">⏳ En progreso</span>
+        </div>
+      </div>
+    </div> -->
+
+    Sin cursos para mostrar por el momento. Estoy en constante aprendizaje y pronto agregaré mis certificaciones y cursos completados aquí. ¡Mantente atento a las actualizaciones!
+  </section>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <p class="footer-copy">© 2025 Ana Sofía Ricardo Aguilar</p>
+      <div class="footer-links">
+        <a href="index.html">Inicio</a>
+        <a href="sobre-mi.html">Sobre mí</a>
+        <a href="proyectos.html">Proyectos</a>
+        <a href="contacto.html">Contacto</a>
+      </div>
+      <div class="footer-socials">
+        <a href="#" aria-label="GitHub">GH</a>
+        <a href="#" aria-label="LinkedIn">LI</a>
+      </div>
+    </div>
+  </footer>
+  <script src="main.js"></script>
+</body>
+</html>
